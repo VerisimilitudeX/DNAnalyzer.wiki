@@ -1,1 +1,1 @@
-Copyright © Piyush Acharya 2022. This is an open-source project with code available to inspect and modify for all.
+Copyright © Piyush Acharya 2022. This is an open-source project with code available to inspect and modify.
