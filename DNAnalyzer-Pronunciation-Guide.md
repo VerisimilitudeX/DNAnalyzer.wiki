@@ -1,0 +1,1 @@
+DNAnalyzer (pronounced dee-en-an-al-i-zer) is a powerful tool for analyzing and interpreting DNA sequences. The 'DN' part of the name is pronounced like the letters 'D' and 'N' in 'DNA', and the 'Analyzer' part is pronounced like the word 'analyzer'. Together, the name is pronounced as a combination of these two parts.
