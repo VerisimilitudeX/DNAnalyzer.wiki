@@ -1,1 +1,1 @@
-Copyright © Piyush Acharya 2023. This is an open-source project with code available to inspect and modify.
+Copyright © Piyush Acharya 2023. DNAnalyzer is a 501(c)(3) nonprofit (EIN: 81-2908499). Licensed under the MIT License.
