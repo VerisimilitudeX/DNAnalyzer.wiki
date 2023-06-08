@@ -1,10 +1,10 @@
 Welcome to the DNAnalyzer wiki!
 
-![DNAnalyzer](https://user-images.githubusercontent.com/96280466/186224441-46dd2029-b9dc-4b3d-aad8-bfd1e1e62f2e.png)
+![image](https://github.com/VerisimilitudeX/DNAnalyzer/assets/96280466/a915a670-fd30-4b96-9c02-98dff2b71f59)
 
-> DNAnalyzer identifies proteins, amino acids, start and stop codons, high coverage regions, regions susceptible to neurodevelopment disorders, transcription factors, and regulatory elements. Researchers are working to extract valuable information from such software to better understand human health and disease. Currently, we are working on developing a Command-Line-Interface (CLI) and Graphical User Interface (GUI) that will enable physicians to quickly and more easily interact with the software, enabling them to identify genetic mutations that may cause disease.
+>Revolutionizing DNA analysis and making it accessible to all through innovative AI-powered analysis and interpretive tools
 
-# [Documents](https://github.com/Verisimilitude11/DNAnalyzer/tree/main/docs)
+# [Documents](https://github.com/VerisimilitudeX/DNAnalyzer/tree/main/docs)
 
 ## Contributing
 
@@ -12,7 +12,7 @@ Welcome to the DNAnalyzer wiki!
 
 #### 1. Fork it 🍴
 
-You can get your own fork (copy) of [DNAnalyzer](https://github.com/Verisimilitude11/DNAnalyzer) by using the `Fork`
+You can get your own fork (copy) of [DNAnalyzer](https://github.com/VerisimilitudeX/DNAnalyzer) by using the `Fork`
 button at the top right of this page.
 
 ![Fork Button](https://github-images.s3.amazonaws.com/help/bootcamp/Bootcamp-Fork.png)
@@ -48,8 +48,8 @@ Examine the modifications using:
  $ git remote -v
  origin https://github.com/Your_Username/DNAnalyzer.git (fetch)                                                      
  origin https://github.com/Your_Username/DNAnalyzer.git (push)                                                        
- upstream https://github.com/theabhishek07/DNAnalyzer.git (fetch)                                                     
- upstream https://github.com/theabhishek07/DNAnalyzer.git (push)
+ upstream https://github.com/Your_Username/DNAnalyzer.git (fetch)                                                     
+ upstream https://github.com/Your_Username/DNAnalyzer.git (push)
  ```
 
 #### 3. Sync with the Remote 🔄
